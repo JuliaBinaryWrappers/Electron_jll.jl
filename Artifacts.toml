@@ -1,94 +1,94 @@
 [[Electron]]
 arch = "aarch64"
-git-tree-sha1 = "758a3da9ca599f1e48055e2ac4bb477b5d6ca261"
+git-tree-sha1 = "232b74256f1d933e3e42341a379289c953d03c23"
 os = "macos"
 
     [[Electron.download]]
-    sha256 = "3ce967c29dc5a873b8055f84cd259cdee078a92208527116b01cb1b6ee5a4854"
-    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.4.1+0/Electron.v43.4.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "21043bf6ebc162f424e9868f7b04e4ee3580f706b310e01ee9471d6e0f4f0ee3"
+    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.9.1+0/Electron.v43.9.1.aarch64-apple-darwin.tar.gz"
 [[Electron]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4dad9da4c0a22272f0dfcddd13c70102619cf1f1"
+git-tree-sha1 = "1046e0f085e6f4158b2ff5060ee8deb9eb503667"
 libc = "glibc"
 os = "linux"
 
     [[Electron.download]]
-    sha256 = "5290ef580214f935022ddd78f538c52e974ddf28c1e6db8fc278f840af237516"
-    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.4.1+0/Electron.v43.4.1.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "3adcfaa8845fefd6c32f0f80b71f41e545e5b63d86c92c44752a9d2eaae2c925"
+    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.9.1+0/Electron.v43.9.1.aarch64-linux-gnu-cxx11.tar.gz"
 [[Electron]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4dad9da4c0a22272f0dfcddd13c70102619cf1f1"
+git-tree-sha1 = "1046e0f085e6f4158b2ff5060ee8deb9eb503667"
 libc = "musl"
 os = "linux"
 
     [[Electron.download]]
-    sha256 = "5290ef580214f935022ddd78f538c52e974ddf28c1e6db8fc278f840af237516"
-    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.4.1+0/Electron.v43.4.1.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "3adcfaa8845fefd6c32f0f80b71f41e545e5b63d86c92c44752a9d2eaae2c925"
+    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.9.1+0/Electron.v43.9.1.aarch64-linux-musl-cxx11.tar.gz"
 [[Electron]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4d00b905a18e8c3fa82e5012bacb7711d5bace9c"
+git-tree-sha1 = "12a6b06acc0ac60c5ab9e83f7d2285e422d60709"
 libc = "glibc"
 os = "linux"
 
     [[Electron.download]]
-    sha256 = "f041394f88c76a2745fe2c2929dd39c10da0baf1c83954f95ced5a73950c7914"
-    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.4.1+0/Electron.v43.4.1.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "6eac013bf1a64cdbf8edca7e15dff07fbc41a383a4d2d151cf811d70fa21117d"
+    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.9.1+0/Electron.v43.9.1.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[Electron]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4d00b905a18e8c3fa82e5012bacb7711d5bace9c"
+git-tree-sha1 = "12a6b06acc0ac60c5ab9e83f7d2285e422d60709"
 libc = "musl"
 os = "linux"
 
     [[Electron.download]]
-    sha256 = "f041394f88c76a2745fe2c2929dd39c10da0baf1c83954f95ced5a73950c7914"
-    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.4.1+0/Electron.v43.4.1.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "6eac013bf1a64cdbf8edca7e15dff07fbc41a383a4d2d151cf811d70fa21117d"
+    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.9.1+0/Electron.v43.9.1.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[Electron]]
 arch = "i686"
-git-tree-sha1 = "00828864cdbe6f40ea73becce191ed2897d6c72e"
+git-tree-sha1 = "734d9987d68c2b11c93eeb426adef1bd4fd22347"
 os = "windows"
 
     [[Electron.download]]
-    sha256 = "b5e26a550c7befeb46e6fe7be782bc2d6e029c8f555dc2596d39ccb431d8b4be"
-    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.4.1+0/Electron.v43.4.1.i686-w64-mingw32.tar.gz"
+    sha256 = "af3d30e9ee22f08196455914c83f832734af7c5ba6579e21c7fca74f42754dbe"
+    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.9.1+0/Electron.v43.9.1.i686-w64-mingw32.tar.gz"
 [[Electron]]
 arch = "x86_64"
-git-tree-sha1 = "eb0e64b4c170ce521e94cfd01c8f3d2068b731dd"
+git-tree-sha1 = "f886c3ea2011bfd86b1ac94d8e42c62e7f16ade3"
 os = "macos"
 
     [[Electron.download]]
-    sha256 = "79645cbabd2674dbcaa7648ba83efa27bdb596fb712fb3ca0d96d39018af27b8"
-    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.4.1+0/Electron.v43.4.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "38134628a547f6468a39aca666ad62b502f08e5f4cbdcf3451d4b4ea77891315"
+    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.9.1+0/Electron.v43.9.1.x86_64-apple-darwin.tar.gz"
 [[Electron]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d39e02b9a3fb0e5283abfd49ffb93b8f1a518c88"
+git-tree-sha1 = "8aba11f846500d9daca778fe21c6cc08ccd0ee21"
 libc = "glibc"
 os = "linux"
 
     [[Electron.download]]
-    sha256 = "e7b3922f4ddfbe4bbb9bca5e4be9d7ec98f69539e52e756c43d9e74f870534e1"
-    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.4.1+0/Electron.v43.4.1.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "2ba2ed1b12167c3b2b7a48693712f45c141dbf575dfbc31524e9aa8427a64b9e"
+    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.9.1+0/Electron.v43.9.1.x86_64-linux-gnu-cxx11.tar.gz"
 [[Electron]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d39e02b9a3fb0e5283abfd49ffb93b8f1a518c88"
+git-tree-sha1 = "8aba11f846500d9daca778fe21c6cc08ccd0ee21"
 libc = "musl"
 os = "linux"
 
     [[Electron.download]]
-    sha256 = "e7b3922f4ddfbe4bbb9bca5e4be9d7ec98f69539e52e756c43d9e74f870534e1"
-    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.4.1+0/Electron.v43.4.1.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "2ba2ed1b12167c3b2b7a48693712f45c141dbf575dfbc31524e9aa8427a64b9e"
+    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.9.1+0/Electron.v43.9.1.x86_64-linux-musl-cxx11.tar.gz"
 [[Electron]]
 arch = "x86_64"
-git-tree-sha1 = "7c871d682d2a8fc6bef2671f87d75fee86465dac"
+git-tree-sha1 = "2f05b3e1594ff14da8644a8b0a210d4b7232d5b5"
 os = "windows"
 
     [[Electron.download]]
-    sha256 = "91f6e0f0a51b9c17c34a600c642b302132d0c5210929546e89b84c50c7138e0d"
-    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.4.1+0/Electron.v43.4.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "b80ee6a8d50062519a06ed01684b6599b9a850a0229626ae89dc0ca727b4dcad"
+    url = "https://github.com/JuliaBinaryWrappers/Electron_jll.jl/releases/download/Electron-v43.9.1+0/Electron.v43.9.1.x86_64-w64-mingw32.tar.gz"
